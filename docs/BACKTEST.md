@@ -2,7 +2,7 @@
 
 Generato automaticamente da `npm run backtest`. Non modificare a mano.
 
-Snapshot del 2026-11-18, dati fino a 2026-10.
+Snapshot del 2026-12-04, dati fino a 2026-11.
 
 ## Come si legge
 
@@ -29,7 +29,7 @@ Un modello utile deve battere entrambi, soprattutto sugli orizzonti lunghi che s
 | Ristorazione e alloggio | 1.67 | 2.07 | 1.70 | si | si |
 | Acqua e servizi per l’abitazione | 1.85 | 2.05 | 1.06 | si | no |
 | Alimentari | 1.97 | 2.88 | 1.98 | si | si |
-| Indice generale dei prezzi al consumo | 2.19 | 2.73 | 2.15 | si | no |
+| Indice generale dei prezzi al consumo | 2.29 | 2.64 | 2.24 | si | no |
 | Assicurazioni e servizi finanziari | 2.33 | 2.44 | 1.69 | si | no |
 | Istruzione | 2.66 | 3.97 | 2.57 | si | no |
 | Telefonia, internet e informazione | 2.70 | 2.94 | 5.17 | si | si |
@@ -53,16 +53,16 @@ Media e mediana su tutte le categorie, per anni di distanza dalla previsione. La
 
 | Orizzonte | MAE modello | MAE RW | MAE ancora | Mediana modello | Mediana RW | Copertura tasso | **Copertura livello** | Errore livello |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 anno | 2.98 | 3.51 | 3.00 | 1.36 | 1.51 | 74.18% | **79.41%** | 2.93% |
-| 2 anni | 3.14 | 4.35 | 3.04 | 1.50 | 1.68 | 69.20% | **74.39%** | 5.23% |
-| 3 anni | 3.16 | 4.51 | 3.15 | 1.67 | 2.03 | 64.71% | **72.79%** | 7.32% |
-| 4 anni | 3.03 | 3.90 | 3.19 | 1.81 | 1.90 | 61.96% | **69.80%** | 8.42% |
-| 5 anni | 3.23 | 3.51 | 3.27 | 1.92 | 2.15 | 58.40% | **63.87%** | 7.83% |
-| 6 anni | 3.36 | 3.99 | 3.36 | 2.00 | 2.16 | 58.82% | **60.63%** | 9.27% |
-| 7 anni | 3.46 | 4.27 | 3.47 | 1.99 | 2.39 | 59.80% | **60.29%** | 10.46% |
-| 8 anni | 3.59 | 4.56 | 3.62 | 2.07 | 2.72 | 60.43% | **60.43%** | 11.91% |
-| 9 anni | 3.68 | 4.40 | 3.76 | 1.98 | 2.38 | 60.59% | **60.59%** | 13.13% |
-| 10 anni | 3.83 | 4.05 | 3.91 | 1.74 | 2.60 | 56.86% | **59.48%** | 13.86% |
+| 1 anno | 2.98 | 3.51 | 3.00 | 1.36 | 1.51 | 74.51% | **79.41%** | 2.93% |
+| 2 anni | 3.14 | 4.35 | 3.04 | 1.50 | 1.68 | 68.51% | **74.39%** | 5.23% |
+| 3 anni | 3.17 | 4.51 | 3.15 | 1.67 | 2.03 | 63.97% | **73.16%** | 7.32% |
+| 4 anni | 3.03 | 3.89 | 3.20 | 1.81 | 1.90 | 61.57% | **69.80%** | 8.43% |
+| 5 anni | 3.23 | 3.51 | 3.27 | 1.92 | 2.15 | 57.98% | **63.87%** | 7.82% |
+| 6 anni | 3.36 | 3.98 | 3.37 | 2.00 | 2.16 | 58.37% | **60.63%** | 9.27% |
+| 7 anni | 3.47 | 4.27 | 3.47 | 1.99 | 2.39 | 58.82% | **60.29%** | 10.47% |
+| 8 anni | 3.60 | 4.55 | 3.63 | 2.07 | 2.72 | 59.36% | **59.89%** | 11.91% |
+| 9 anni | 3.69 | 4.39 | 3.77 | 1.98 | 2.38 | 60.00% | **59.41%** | 13.14% |
+| 10 anni | 3.84 | 4.04 | 3.92 | 1.74 | 2.42 | 56.21% | **58.82%** | 13.86% |
 
 Le colonne di copertura indicano la quota di casi in cui il valore reale è caduto nella banda dichiarata all’80%. Un modello ben calibrato sta vicino a 80: molto sotto significa bande troppo strette (falsa sicurezza), molto sopra bande troppo larghe.
 
@@ -87,7 +87,7 @@ La ragione è strutturale e non si elimina con un modello di questa famiglia: in
 | Carburante ed esercizio del veicolo | 0.19 | 0.33 | 14.59 | 29 |
 | Ristorazione e alloggio | 0.56 | 0.26 | 3.34 | 29 |
 | Alimentari | 0.31 | 0.04 | 2.99 | 29 |
-| Indice generale dei prezzi al consumo | 0.25 | 0.00 | 5.57 | 29 |
+| Indice generale dei prezzi al consumo | 0.22 | 0.00 | 5.58 | 29 |
 | Salute | 0.25 | -0.00 | 1.19 | 29 |
 | Manutenzione dell’abitazione | 0.56 | -0.00 | 2.79 | 29 |
 | Affitti di mercato | 0.71 | -0.03 | 3.37 | 29 |
