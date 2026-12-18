@@ -2,7 +2,7 @@
 
 Generato automaticamente da `npm run backtest`. Non modificare a mano.
 
-Snapshot del 2026-12-04, dati fino a 2026-11.
+Snapshot del 2026-12-18, dati fino a 2026-11.
 
 ## Come si legge
 
@@ -19,25 +19,25 @@ Un modello utile deve battere entrambi, soprattutto sugli orizzonti lunghi che s
 
 | Categoria | MAE modello | MAE RW | MAE ancora | Meglio di RW | Meglio di ancora |
 |---|---:|---:|---:|:--:|:--:|
-| Cura della persona e altre spese | 0.92 | 1.54 | 0.97 | si | si |
-| Abbigliamento e calzature | 1.08 | 0.99 | 1.32 | no | si |
-| Manutenzione dell’abitazione | 1.13 | 1.45 | 1.07 | si | no |
-| Tempo libero, sport e cultura | 1.29 | 1.57 | 1.40 | si | si |
-| Salute | 1.32 | 1.63 | 1.14 | si | no |
-| Affitti di mercato | 1.51 | 1.70 | 1.46 | si | no |
-| Mobili e articoli per la casa | 1.52 | 1.72 | 1.72 | si | si |
-| Ristorazione e alloggio | 1.67 | 2.07 | 1.70 | si | si |
-| Acqua e servizi per l’abitazione | 1.85 | 2.05 | 1.06 | si | no |
-| Alimentari | 1.97 | 2.88 | 1.98 | si | si |
+| Cura della persona e altre spese | 0.90 | 1.51 | 0.95 | si | si |
+| Abbigliamento e calzature | 1.00 | 0.90 | 1.27 | no | si |
+| Manutenzione dell’abitazione | 1.17 | 1.44 | 1.09 | si | no |
+| Tempo libero, sport e cultura | 1.33 | 1.65 | 1.35 | si | si |
+| Salute | 1.34 | 1.60 | 1.14 | si | no |
+| Mobili e articoli per la casa | 1.47 | 1.66 | 1.70 | si | si |
+| Affitti di mercato | 1.48 | 1.66 | 1.38 | si | no |
+| Ristorazione e alloggio | 1.53 | 1.72 | 1.49 | si | no |
+| Acqua e servizi per l’abitazione | 1.89 | 2.10 | 1.09 | si | no |
+| Alimentari | 1.91 | 2.69 | 1.93 | si | si |
 | Indice generale dei prezzi al consumo | 2.29 | 2.64 | 2.24 | si | no |
-| Assicurazioni e servizi finanziari | 2.33 | 2.44 | 1.69 | si | no |
-| Istruzione | 2.66 | 3.97 | 2.57 | si | no |
-| Telefonia, internet e informazione | 2.70 | 2.94 | 5.17 | si | si |
-| Trasporto pubblico | 4.15 | 6.14 | 4.32 | si | si |
-| Carburante ed esercizio del veicolo | 5.05 | 6.57 | 5.03 | si | no |
-| Elettricità, gas e altri combustibili | 23.52 | 27.39 | 22.65 | si | no |
+| Assicurazioni e servizi finanziari | 2.29 | 2.36 | 1.74 | si | no |
+| Istruzione | 2.63 | 3.96 | 2.56 | si | no |
+| Telefonia, internet e informazione | 2.88 | 2.97 | 5.32 | si | si |
+| Carburante ed esercizio del veicolo | 4.31 | 5.79 | 4.31 | si | no |
+| Trasporto pubblico | 4.32 | 6.43 | 4.47 | si | si |
+| Elettricità, gas e altri combustibili | 24.08 | 27.73 | 23.24 | si | no |
 
-Il modello batte il random walk in **16/17** categorie e l’ancora fissa in **8/17**.
+Il modello batte il random walk in **16/17** categorie e l’ancora fissa in **7/17**.
 
 ### Come interpretare il confronto con l’ancora fissa
 
@@ -53,16 +53,16 @@ Media e mediana su tutte le categorie, per anni di distanza dalla previsione. La
 
 | Orizzonte | MAE modello | MAE RW | MAE ancora | Mediana modello | Mediana RW | Copertura tasso | **Copertura livello** | Errore livello |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 anno | 2.98 | 3.51 | 3.00 | 1.36 | 1.51 | 74.51% | **79.41%** | 2.93% |
-| 2 anni | 3.14 | 4.35 | 3.04 | 1.50 | 1.68 | 68.51% | **74.39%** | 5.23% |
-| 3 anni | 3.17 | 4.51 | 3.15 | 1.67 | 2.03 | 63.97% | **73.16%** | 7.32% |
-| 4 anni | 3.03 | 3.89 | 3.20 | 1.81 | 1.90 | 61.57% | **69.80%** | 8.43% |
-| 5 anni | 3.23 | 3.51 | 3.27 | 1.92 | 2.15 | 57.98% | **63.87%** | 7.82% |
-| 6 anni | 3.36 | 3.98 | 3.37 | 2.00 | 2.16 | 58.37% | **60.63%** | 9.27% |
-| 7 anni | 3.47 | 4.27 | 3.47 | 1.99 | 2.39 | 58.82% | **60.29%** | 10.47% |
-| 8 anni | 3.60 | 4.55 | 3.63 | 2.07 | 2.72 | 59.36% | **59.89%** | 11.91% |
-| 9 anni | 3.69 | 4.39 | 3.77 | 1.98 | 2.38 | 60.00% | **59.41%** | 13.14% |
-| 10 anni | 3.84 | 4.04 | 3.92 | 1.74 | 2.42 | 56.21% | **58.82%** | 13.86% |
+| 1 anno | 2.94 | 3.46 | 2.98 | 1.40 | 1.32 | 74.18% | **79.74%** | 2.94% |
+| 2 anni | 3.14 | 4.34 | 3.03 | 1.56 | 1.60 | 69.55% | **74.39%** | 5.26% |
+| 3 anni | 3.16 | 4.45 | 3.14 | 1.63 | 1.67 | 67.28% | **72.06%** | 7.54% |
+| 4 anni | 3.02 | 3.92 | 3.19 | 1.75 | 1.85 | 63.92% | **67.45%** | 8.57% |
+| 5 anni | 3.22 | 3.35 | 3.27 | 1.87 | 2.15 | 59.66% | **64.29%** | 7.73% |
+| 6 anni | 3.35 | 3.91 | 3.35 | 1.93 | 2.10 | 57.92% | **61.09%** | 9.27% |
+| 7 anni | 3.47 | 4.19 | 3.46 | 1.96 | 2.47 | 56.37% | **59.31%** | 10.48% |
+| 8 anni | 3.58 | 4.47 | 3.61 | 2.10 | 2.75 | 59.89% | **59.89%** | 11.89% |
+| 9 anni | 3.70 | 4.33 | 3.76 | 1.98 | 2.41 | 55.88% | **59.41%** | 13.04% |
+| 10 anni | 3.84 | 4.06 | 3.91 | 1.74 | 2.33 | 54.90% | **61.44%** | 13.92% |
 
 Le colonne di copertura indicano la quota di casi in cui il valore reale è caduto nella banda dichiarata all’80%. Un modello ben calibrato sta vicino a 80: molto sotto significa bande troppo strette (falsa sicurezza), molto sopra bande troppo larghe.
 
@@ -80,20 +80,20 @@ La ragione è strutturale e non si elimina con un modello di questa famiglia: in
 
 | Categoria | phi | spread (p.p.) | ultimo (%) | oss. |
 |---|---:|---:|---:|---:|
-| Elettricità, gas e altri combustibili | 0.15 | 2.11 | 35.19 | 29 |
-| Assicurazioni e servizi finanziari | 0.34 | 1.09 | 1.67 | 29 |
-| Trasporto pubblico | 0.15 | 1.07 | 4.48 | 29 |
-| Acqua e servizi per l’abitazione | 0.55 | 1.04 | 3.18 | 29 |
-| Carburante ed esercizio del veicolo | 0.19 | 0.33 | 14.59 | 29 |
-| Ristorazione e alloggio | 0.56 | 0.26 | 3.34 | 29 |
-| Alimentari | 0.31 | 0.04 | 2.99 | 29 |
+| Elettricità, gas e altri combustibili | 0.15 | 2.27 | 40.02 | 29 |
+| Assicurazioni e servizi finanziari | 0.34 | 1.07 | 0.79 | 29 |
+| Acqua e servizi per l’abitazione | 0.53 | 1.07 | 3.18 | 29 |
+| Trasporto pubblico | 0.17 | 0.84 | 3.44 | 29 |
+| Carburante ed esercizio del veicolo | 0.16 | 0.28 | 12.57 | 29 |
+| Ristorazione e alloggio | 0.60 | 0.16 | 2.21 | 29 |
+| Alimentari | 0.32 | 0.05 | 2.99 | 29 |
+| Salute | 0.21 | 0.00 | 0.99 | 29 |
 | Indice generale dei prezzi al consumo | 0.22 | 0.00 | 5.58 | 29 |
-| Salute | 0.25 | -0.00 | 1.19 | 29 |
-| Manutenzione dell’abitazione | 0.56 | -0.00 | 2.79 | 29 |
-| Affitti di mercato | 0.71 | -0.03 | 3.37 | 29 |
-| Cura della persona e altre spese | 0.61 | -0.04 | 2.77 | 29 |
-| Tempo libero, sport e cultura | 0.59 | -0.15 | 1.61 | 29 |
-| Mobili e articoli per la casa | 0.46 | -0.53 | 1.60 | 29 |
-| Abbigliamento e calzature | 0.66 | -0.64 | 0.74 | 29 |
-| Istruzione | 0.32 | -0.72 | 1.19 | 29 |
-| Telefonia, internet e informazione | 0.27 | -3.00 | 4.26 | 29 |
+| Manutenzione dell’abitazione | 0.54 | -0.00 | 2.88 | 29 |
+| Affitti di mercato | 0.71 | -0.02 | 3.05 | 29 |
+| Cura della persona e altre spese | 0.54 | -0.03 | 2.67 | 29 |
+| Tempo libero, sport e cultura | 0.54 | -0.13 | 2.12 | 29 |
+| Mobili e articoli per la casa | 0.40 | -0.55 | 1.60 | 29 |
+| Abbigliamento e calzature | 0.65 | -0.63 | 0.65 | 29 |
+| Istruzione | 0.32 | -0.74 | 1.29 | 29 |
+| Telefonia, internet e informazione | 0.28 | -3.00 | 5.21 | 29 |
